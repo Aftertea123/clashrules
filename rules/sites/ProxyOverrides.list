@@ -3,8 +3,8 @@
 # Priority: before generic blocking, geographic and UDP/443 rules.
 DOMAIN-SUFFIX,linux.do
 DOMAIN-SUFFIX,jsdelivr.net
-# 91cg: site, image host, HLS playlist and segment hosts.
+# 91cg: site, rotating pic/op 6-letter .cn CDN hosts, and HLS segment hosts.
 DOMAIN-REGEX,(?i)(^|[.])91cg[a-z0-9-]*[.]((com|net|org|co)[.])?[a-z0-9-]+$
-DOMAIN,pic.nsxxlj.cn
-DOMAIN,op.udhhzr.cn
+DOMAIN-REGEX,(?i)^(pic|op)[.][a-z]{6}[.]cn$
 DOMAIN-SUFFIX,ucjosl.cn
+DOMAIN-SUFFIX,oolrvd.cn
