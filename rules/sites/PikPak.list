@@ -1,0 +1,8 @@
+# Mihomo classical/text. Node selector, after PikPakDownload.
+# Service domains from v2fly/domain-list-community/data/pikpak, without telemetry.
+DOMAIN-SUFFIX,mypikpak.com
+DOMAIN-SUFFIX,mypikpak.net
+DOMAIN-SUFFIX,pickpackapp.com
+DOMAIN-SUFFIX,pikpak.io
+DOMAIN-SUFFIX,pikpak.me
+DOMAIN-SUFFIX,pikpakdrive.com

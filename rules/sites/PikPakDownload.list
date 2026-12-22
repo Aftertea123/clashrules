@@ -1,0 +1,6 @@
+# Mihomo classical/text. DIRECT, before PikPak and general proxy rules.
+# Keep link generation and file transfers on the same exit (AList #6986).
+DOMAIN,api-drive.mypikpak.com
+DOMAIN,api-drive.mypikpak.net
+# Match rotating dl-a10b-*/dl-z01a-* hosts and dl.pikpak.io/site subdomains.
+DOMAIN-REGEX,^([a-z0-9-]+\.)*dl(-[a-z0-9-]+)?\.(mypikpak\.(com|net)|pikpak\.(io|site|me)|pikpakdrive\.com)$
