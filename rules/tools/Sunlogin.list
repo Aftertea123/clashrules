@@ -1,0 +1,37 @@
+# Sunlogin / AweSun - Mihomo classical text, policy DIRECT.
+# Match before generic blocking, regional rules and UDP/443 rejection.
+# Oray sign-in, control, relay and client resources.
+DOMAIN-SUFFIX,oray.com
+DOMAIN-SUFFIX,oray.net
+DOMAIN-SUFFIX,sunlogin.net
+DOMAIN-SUFFIX,orayimg.com
+
+# AweSun international service.
+DOMAIN-SUFFIX,aweray.com
+DOMAIN-SUFFIX,aweray.net
+DOMAIN-SUFFIX,awesun.com
+
+# Windows: client, controller, standalone host and background service.
+# Process rules also cover P2P/relay connections to IPs without hostnames.
+PROCESS-NAME,SunloginClient.exe
+PROCESS-NAME,SunloginClientLite.exe
+PROCESS-NAME,SunloginClient_Lite.exe
+PROCESS-NAME,SunloginRemote.exe
+PROCESS-NAME,SunloginService.exe
+PROCESS-NAME,Sunlogin.exe
+PROCESS-NAME,AweSun.exe
+PROCESS-NAME,OldAweSun.exe
+PROCESS-NAME,AweSunRemote.exe
+PROCESS-NAME,AweSunService.exe
+
+# Desktop clients without an .exe suffix.
+PROCESS-NAME,SunloginClient
+PROCESS-NAME,SunloginRemote
+PROCESS-NAME,sunloginclient
+PROCESS-NAME,AweSun
+
+# Android controller and host packages.
+PROCESS-NAME,com.oray.sunlogin
+PROCESS-NAME,com.oray.sunlogin.service
+PROCESS-NAME,com.awesun.remote
+PROCESS-NAME,com.awesun.client.service
