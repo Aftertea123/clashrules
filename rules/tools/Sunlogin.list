@@ -30,6 +30,14 @@ PROCESS-NAME,SunloginRemote
 PROCESS-NAME,sunloginclient
 PROCESS-NAME,AweSun
 
+# macOS launch agents and desktop helpers (AweSun and older Sunlogin).
+PROCESS-NAME,AweSun_Desktop
+PROCESS-NAME,AweSun_Helper
+PROCESS-NAME,SunloginClient_Desktop
+PROCESS-NAME,SunloginClient_Helper
+PROCESS-NAME,Sunlogin_Desktop
+PROCESS-NAME,Sunlogin_Helper
+
 # Android controller and host packages.
 PROCESS-NAME,com.oray.sunlogin
 PROCESS-NAME,com.oray.sunlogin.service
